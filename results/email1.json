@@ -1,0 +1,59 @@
+{
+  "header": {
+    "subject": "Bill of Materials Submission – Greenview Apartment Project",
+    "from_add": "m.torres@solidbuildsupplies.com",
+    "to_add": "procurement@everestdevelopers.org",
+    "recieved_date": "March 4, 2025"
+  },
+  "BillOfMaterials": {
+    "components": [
+      {
+        "name": "Structural Materials",
+        "materials": [
+          "Cement (Grade 43)",
+          "Cement (Grade 53)",
+          "TMT steel bars",
+          "Coarse aggregates",
+          "Fine aggregates"
+        ]
+      },
+      {
+        "name": "Masonry",
+        "materials": [
+          "Standard clay bricks",
+          "AAC blocks"
+        ]
+      },
+      {
+        "name": "Plumbing Materials",
+        "materials": [
+          "uPVC pipes",
+          "CPVC fittings",
+          "Valves",
+          "Water meter units"
+        ]
+      },
+      {
+        "name": "Electrical Materials",
+        "materials": [
+          "Conduits",
+          "Wiring",
+          "Switchboards",
+          "MCBs",
+          "Distribution panels"
+        ]
+      },
+      {
+        "name": "Finishing Materials",
+        "materials": [
+          "Floor tiles",
+          "Wall putty",
+          "Interior paints",
+          "Exterior paints",
+          "Primer"
+        ]
+      }
+    ]
+  },
+  "summary": "The email provides the Bill of Materials for the Greenview Apartment Project, detailing structural, masonry, plumbing, electrical, and finishing materials, along with notes on availability and delivery timelines. The sender requests review and approval to proceed with material reservation and scheduling."
+}

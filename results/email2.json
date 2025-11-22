@@ -1,0 +1,58 @@
+{
+  "header": {
+    "subject": "Submission of Bill of Materials for Infrastructure Procurement – Riverside Development Project",
+    "from_add": "p.menon@infratechsolutions.co",
+    "to_add": "infra.procurement@northbridgegroup.org",
+    "recieved_date": "March 4, 2025"
+  },
+  "BillOfMaterials": {
+    "components": [
+      {
+        "name": "Roadworks Materials",
+        "materials": [
+          "Ready-mix asphalt",
+          "Geotextile fabric",
+          "Crushed stone base",
+          "Bituminous binders"
+        ]
+      },
+      {
+        "name": "Drainage & Utility Components",
+        "materials": [
+          "HDPE drainage pipes",
+          "RCC manhole covers",
+          "Precast concrete chambers",
+          "Stormwater grates"
+        ]
+      },
+      {
+        "name": "Electrical Infrastructure",
+        "materials": [
+          "Streetlight poles",
+          "LED luminaires",
+          "Feeder pillars",
+          "Underground cable sets"
+        ]
+      },
+      {
+        "name": "Water Supply Infrastructure",
+        "materials": [
+          "DI pipes",
+          "Gate valves",
+          "Hydrants",
+          "Surface boxes",
+          "Pipe fittings"
+        ]
+      },
+      {
+        "name": "Structural Components",
+        "materials": [
+          "Reinforced concrete segments",
+          "Rebar sets",
+          "Foundation aggregates"
+        ]
+      }
+    ]
+  },
+  "summary": "The email provides the Bill of Materials for the Riverside Development Project, listing materials for roadworks, drainage utilities, electrical infrastructure, water supply systems, and structural components. The sender requests review and notes that electrical infrastructure lead times depend on final specification approval."
+}
